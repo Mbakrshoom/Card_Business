@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 
 void main() {
-  runApp(const Business_Card());
+  runApp(const Business_Card()
+  );
+  
 }
 
 class Business_Card extends StatelessWidget {
